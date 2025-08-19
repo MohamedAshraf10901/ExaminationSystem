@@ -1,0 +1,14 @@
+I:\C#Assignments\ExaminationSystem\ExaminationSystem\bin\Debug\net6.0\ExaminationSystem.exe
+I:\C#Assignments\ExaminationSystem\ExaminationSystem\bin\Debug\net6.0\ExaminationSystem.deps.json
+I:\C#Assignments\ExaminationSystem\ExaminationSystem\bin\Debug\net6.0\ExaminationSystem.runtimeconfig.json
+I:\C#Assignments\ExaminationSystem\ExaminationSystem\bin\Debug\net6.0\ExaminationSystem.dll
+I:\C#Assignments\ExaminationSystem\ExaminationSystem\bin\Debug\net6.0\ExaminationSystem.pdb
+I:\C#Assignments\ExaminationSystem\ExaminationSystem\obj\Debug\net6.0\ExaminationSystem.GeneratedMSBuildEditorConfig.editorconfig
+I:\C#Assignments\ExaminationSystem\ExaminationSystem\obj\Debug\net6.0\ExaminationSystem.AssemblyInfoInputs.cache
+I:\C#Assignments\ExaminationSystem\ExaminationSystem\obj\Debug\net6.0\ExaminationSystem.AssemblyInfo.cs
+I:\C#Assignments\ExaminationSystem\ExaminationSystem\obj\Debug\net6.0\ExaminationSystem.csproj.CoreCompileInputs.cache
+I:\C#Assignments\ExaminationSystem\ExaminationSystem\obj\Debug\net6.0\ExaminationSystem.dll
+I:\C#Assignments\ExaminationSystem\ExaminationSystem\obj\Debug\net6.0\refint\ExaminationSystem.dll
+I:\C#Assignments\ExaminationSystem\ExaminationSystem\obj\Debug\net6.0\ExaminationSystem.pdb
+I:\C#Assignments\ExaminationSystem\ExaminationSystem\obj\Debug\net6.0\ExaminationSystem.genruntimeconfig.cache
+I:\C#Assignments\ExaminationSystem\ExaminationSystem\obj\Debug\net6.0\ref\ExaminationSystem.dll
